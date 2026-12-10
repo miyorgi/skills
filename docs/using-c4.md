@@ -2,7 +2,7 @@
 
 Open the project you want to model. The skill helps your agent discuss the architecture and edit the model. The local Miyorgi CLI checks it and serves the interactive diagrams.
 
-## Install once on your Mac
+## Clean install on macOS
 
 In Terminal, install the CLI and confirm you can run it:
 
@@ -11,7 +11,29 @@ brew install --cask miyorgi/tap/c4
 miyorgi --version
 ```
 
-Then `cd` into your project folder and follow the row for your agent. Setup installs the skill in that project. Codex, OpenCode and Pi can all read the same `.agents/skills/c4` folder, so running the Codex setup command once covers all three.
+In your project folder, run `miyorgi c4 setup --agent codex` for Codex, OpenCode or Pi, or `miyorgi c4 setup --agent claude` for Claude Code. Open a new chat in that folder. Codex, OpenCode and Pi share the same project skill.
+
+## Upgrade an existing installation
+
+Update the CLI once on your Mac:
+
+```sh
+brew update
+brew upgrade --cask miyorgi/tap/c4
+miyorgi --version
+```
+
+Then run the same setup command in each project whose skill you want to refresh. If setup finds a different copy, review any local edits first. To replace that copy with the bundled version, add `--force` to the setup command. Start a new chat to load the updated skill.
+
+## Open the desktop preview
+
+1. In **Codex desktop**, open your local project. In **Claude Desktop**, choose **Code**, start a local session and select the project folder.
+2. Ask: **“Use the C4 skill to show the context diagram in the preview pane beside this chat.”**
+3. If the agent replies with a link, paste the entire local URL into the app’s browser pane. Include everything after `#`, which lets the viewer access the model. Leave the viewer running as you request edits.
+
+For OpenCode desktop, open the local viewer link from the chat. You can also start the viewer yourself with `miyorgi c4 serve --file workspace.dsl` from the model’s folder.
+
+## Setup by agent
 
 | Where you work | Run in the project folder | Start a session and use the skill |
 | --- | --- | --- |
