@@ -8,6 +8,8 @@ brew install --cask miyorgi/tap/c4
 
 Resolve `miyorgi` on PATH and run `miyorgi --version`. The official getting-started page is https://miyorgi.com/c4#download. Do not offer Windows or Docker installation while those releases are unavailable. Do not ask users to compile the private implementation repository.
 
+For desktop and terminal instructions, see the [guide for Codex, Claude, OpenCode and Pi](https://github.com/miyorgi/skills/blob/main/docs/using-c4.md).
+
 ## Starting from the binary
 
 From the user's project folder, run:
