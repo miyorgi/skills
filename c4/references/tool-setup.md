@@ -20,7 +20,7 @@ miyorgi c4 setup
 
 Setup lets the user choose Codex or Claude Code and installs the C4 skill bundled with that binary. It also records the executable path in `references/runtime.json`, so the assistant can use it without changing PATH.
 
-For a non-interactive setup, use `miyorgi c4 setup --agent codex` or `miyorgi c4 setup --agent claude`. The project destinations are `.agents/skills/c4` and `.claude/skills/c4`, respectively. An existing different skill is preserved unless replacement is explicitly requested with `--force`.
+For a non-interactive setup, use `miyorgi c4 setup --agent codex` or `miyorgi c4 setup --agent claude`. The project destinations are `.agents/skills/c4` and `.claude/skills/c4`, respectively. OpenCode and Pi also read the project’s `.agents/skills/c4` directory, so they can use the Codex setup command. An existing different skill is preserved unless replacement is explicitly requested with `--force`.
 
 ## Starting from the public skill
 
