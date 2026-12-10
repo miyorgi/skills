@@ -101,7 +101,9 @@ properties {
 Use a six-digit hex value. An explicit user preference, including a supplied
 palette or neutral styling, takes priority. Use the palette's designated primary
 colour when one is given. Preserve colours already set in the DSL unless the
-user asks to update them.
+user asks to update them. When adapting a reference diagram, carry over its evidenced
+colour groupings even for fictional systems. Apply an actor colour only if the
+reference assigns one to that role.
 
 When creating or updating a view, check the brand of any visible named company
 or product with no colour set, including existing third-party systems. Confirm
