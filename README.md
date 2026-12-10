@@ -32,6 +32,10 @@ The references explain the detailed rules:
 
 The skill guides model authoring. The binary checks the model and turns it into a diagram. The DSL workspace remains the source of truth.
 
+## Use C4 in your agent
+
+[Follow the setup guide for Codex, Claude, OpenCode or Pi](docs/using-c4.md). It covers desktop and terminal sessions, Claude Desktop Chat, and opening your first diagram.
+
 ## Start with the native tool
 
 The native tool is currently available for macOS on Apple silicon and Intel.
