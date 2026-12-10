@@ -9,3 +9,7 @@ Select an element to inspect its full description. Static rendering shows displa
 All C4 levels use white interiors and brand-coloured outlines and text without depth shading. Colours darken as needed for contrast; neutral grey is the fallback. See [modeling.md](modeling.md#brand-colours) for ownership and contrast settings.
 
 Classify a visible issue before editing: incorrect elements, ownership, directions, descriptions or scope require a model correction. Poor spacing, routing or text treatment in an otherwise truthful model requires a renderer fix. Capture the model, view key, screenshot, expected reading and actual problem. Do not introduce coordinates or alter architecture facts to disguise a renderer defect.
+
+## Export
+
+With a CLI that supports `export`, use `miyorgi c4 export --file workspace.dsl --view ViewKey --out diagram.svg` for a static SVG or `--out diagram.html` for an offline interactive diagram. The HTML contains a Download PNG button. Select the view key from the model. The command preserves existing output files and fails if the destination exists. If the installed CLI does not support `export`, explain that an update is needed.
