@@ -13,7 +13,7 @@ Before the first preview of a new model, scan the visible company and product na
 
 1. Search the current DSL for the target and read the matching block. For removes and alias changes, follow every alias reference, including deployment instances, their relationships, and explicit view entries. If the request refers to implementation, read the relevant source or configuration. If the target, scope, or required relationship is unclear, use the shared workflow.
 2. Apply one targeted patch. For a display-name change, keep the alias. For an exact reversal, use the previous patch if available and verify it against the current file. Read a reference only when the edit needs it.
-3. Run one full model check after the patch. If a preview is already open for this file, let it refresh and verify the affected view there. Confirm what changed. Surface a check result only if it affects the outcome or the user asks for it.
+3. Run one full model check after the patch. If a preview is already open for this file, let it refresh and verify the affected view there.
 
 | Change | Reference |
 | --- | --- |
@@ -38,8 +38,10 @@ If an edit or check fails, reread the relevant DSL and diagnostics. Repair the s
 
 Reuse an existing preview for the same file when available. Use the full URL printed by `serve`, including its access token. In a desktop coding agent with a preview pane, open the URL in that pane. If you cannot control the pane, give the user a clickable link to open there. Launch a separate browser only if the user requests it or you are in a terminal-only host.
 
-For broader modelling changes, verify the requested view against the [outcome checks](references/authoring.md#outcome-checks), then inspect shapes and legibility. For renderer issues, retain the DSL, view key, screenshot and expected reading. Report what you could inspect.
+For broader modelling changes, verify the requested view against the [outcome checks](references/authoring.md#outcome-checks), then inspect shapes and legibility. For renderer issues, retain the DSL, view key, screenshot and expected reading.
 
-Finish with what changed in the model or diagram. Mention a file path only when requested or when it helps the user find or inspect the model. Include a preview link if needed. Report validation issues that affect the result, and mention successful checks only when asked. If the executable is unavailable, continue drafting but state that checking and previewing did not run. The supported DSL is a deliberate subset: unsupported syntax is an explicit capability gap, not permission to fabricate an alternative. Viewer architecture editing and saved Structurizr JSON layout import are unsupported.
+Lead with the architecture answer or what changed and why. For a routine edit, one sentence is often enough: “Added a Statement Store so the Backend can save and retrieve PDF account statements.” Keep clean checks and routine preview status out of the reply. Mention verification when asked, or when a warning, failure or unavailable check affects the result. Skip “visual rendering was not inspected” unless visual verification was requested or the preview limitation matters. Link the requested preview only when the user needs the link to open it. Mention a file path when it helps the user find the model.
+
+If the executable is unavailable, continue drafting and disclose any requested work that could not be checked or previewed. The supported DSL is a deliberate subset: unsupported syntax is an explicit capability gap, not permission to fabricate an alternative. Viewer architecture editing and saved Structurizr JSON layout import are unsupported.
 
 If the user asks where to report a Miyorgi problem or suggest an improvement, share the [feedback page](https://miyorgi.com/feedback/).
