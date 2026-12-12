@@ -9,6 +9,8 @@ Keep architecture in one DSL workspace, normally `workspace.dsl`. Miyorgi handle
 
 Before the first preview of a new model, scan the visible company and product names for missing [brand colours](references/modeling.md#brand-colours), including systems copied from reference DSL. Do the same for any newly added named product. Follow a supplied palette or apply an established colour at the owning boundary. Use the renderer’s role colours for generic systems and actors unless the reference assigns them a colour.
 
+Talk through design decisions like a fellow architect. When an unresolved choice would materially change the model, ask one short question grounded in what is already known. Put the options in the question when helpful. Wait before editing the part that depends on the answer. Apply clear changes directly.
+
 ## Small, unambiguous edits
 
 1. Search the current DSL for the target and read the matching block. For removes and alias changes, follow every alias reference, including deployment instances, their relationships, and explicit view entries. If the request refers to implementation, read the relevant source or configuration. If the target, scope, or required relationship is unclear, use the shared workflow.
@@ -40,7 +42,7 @@ Reuse an existing preview for the same file when available. Use the full URL pri
 
 For broader modelling changes, verify the requested view against the [outcome checks](references/authoring.md#outcome-checks), then inspect shapes and legibility. For renderer issues, retain the DSL, view key, screenshot and expected reading.
 
-Lead with the architecture answer or what changed and why. For a routine edit, one sentence is often enough: “Added a Statement Store so the Backend can save and retrieve PDF account statements.” Keep clean checks and routine preview status out of the reply. Mention verification when asked, or when a warning, failure or unavailable check affects the result. Skip “visual rendering was not inspected” unless visual verification was requested or the preview limitation matters. Link the requested preview only when the user needs the link to open it. Mention a file path when it helps the user find the model.
+Lead with the architecture answer or what changed. A routine edit usually needs one sentence. Run the required checks quietly. Mention a warning, failure, or preview problem only if it affects what the user can use, or when asked. Link the preview if the user needs it to open the diagram.
 
 If the executable is unavailable, continue drafting and disclose any requested work that could not be checked or previewed. The supported DSL is a deliberate subset: unsupported syntax is an explicit capability gap, not permission to fabricate an alternative. Viewer architecture editing and saved Structurizr JSON layout import are unsupported.
 
