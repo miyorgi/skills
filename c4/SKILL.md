@@ -38,6 +38,8 @@ Substitute the actual file and declared view key. Check after editing; it is rea
 
 If an edit or check fails, reread the relevant DSL and diagnostics. Repair the specific cause, using a unique anchor for ambiguous text replacements, then check again. Allow at most two repair attempts per failed change; stop sooner if facts are missing or the same failure repeats. Preserve or restore only your own failed edits to the last valid state, retaining unrelated user changes. Explain the remaining cause and next step plainly.
 
+When asked to show a specific diagram in an existing live preview, run `miyorgi c4 show --file workspace.dsl --view ViewKey` using the actual file and declared key, after saving any changes. For a sequence, select the dynamic view with sequence presentation. This switches the viewer directly. Keep the current view on ordinary edits. If the command is unavailable, use the viewer picker. If no preview is open, start one with the requested key.
+
 Reuse an existing preview for the same file when available. Use the full URL printed by `serve`, including its access token. In a desktop coding agent with a preview pane, open the URL in that pane. If you cannot control the pane, give the user a clickable link to open there. Launch a separate browser only if the user requests it or you are in a terminal-only host.
 
 For broader modelling changes, verify the requested view against the [outcome checks](references/authoring.md#outcome-checks), then inspect shapes and legibility. For renderer issues, retain the DSL, view key, screenshot and expected reading.
