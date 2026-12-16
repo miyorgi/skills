@@ -25,7 +25,7 @@ A container belongs inside its owning software system. An external software syst
 
 ### Groups
 
-On a busy view, check the existing model, agreed scope and relevant project docs for boundaries first. Many boxes are a cue to investigate, never evidence of ownership. If the distinction matters and remains unresolved, ask one concrete question using names from the model. For example, “Are the Claims Portal, Register and Triage Service separate systems or parts of one Claims system?”
+Look for established groups whenever you model new structure. Check the DSL, agreed scope and relevant project docs. A shared team, similar names or a crowded view alone cannot establish a system boundary. If the distinction matters and remains unresolved, ask one concrete question using names from the model. For example, “Are the Claims Portal, Register and Triage Service separate systems or parts of one Claims system?”
 
 - For separate systems in a confirmed domain, keep them as peers and show the domain as a named group.
 - For applications or stores inside one system, show that system once on the landscape and its internals in a container view. Confirm the scope before restructuring an existing model.
