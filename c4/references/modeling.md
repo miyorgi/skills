@@ -119,8 +119,17 @@ when the asset uses multiple colours. Use a confidently known colour if lookup
 is unavailable. Otherwise use neutral grey and continue. A generic provider,
 fictional name, ambiguous brand or technology choice alone does not establish
 a brand. For example, hosting a bank's API on AWS leaves the API in the bank's
-palette. Ask about a palette only when the user wants a specific treatment and
-the choice matters.
+palette.
+
+Skip palette questions during ordinary modelling. A domain name alone gives
+no reason to assign its members a brand colour. Keep named groups legible
+without colour. For a request like “Make these groups easier to follow”,
+preserve existing colours and improve the view first. If the user asks to
+colour by ownership and the project has two plausible meanings, ask once,
+“Do you mean the team that runs each system or the company that owns it?”
+Reuse the answer across views. If the requested styling is unsupported,
+say so briefly and offer a supported alternative. Never change ownership,
+tags or group membership just to obtain a colour.
 
 Apply the colour at the narrowest owning boundary it represents. Use a workspace
 default for a workspace dedicated to that brand. Set a separately branded system

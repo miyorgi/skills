@@ -17,7 +17,7 @@ Keep one editable DSL workspace, normally `workspace.dsl`. Miyorgi handles layou
 
 Use the [shared modelling workflow](references/authoring.md#modelling-workflow) for new models and design work. For small edits use the steps below.
 
-Before the first preview of a new model, scan the visible company and product names for missing [brand colours](references/modeling.md#brand-colours), including systems copied from reference DSL. Do the same for any newly added named product. Follow a supplied palette or apply an established colour at the owning boundary. Use the renderer’s role colours for generic systems and actors unless the reference assigns them a colour.
+Preserve the project palette and apply defaults silently. Ask about colour only when the user wants colour to convey something and its meaning is unclear. Before the first preview of a new model, scan the visible company and product names for missing [brand colours](references/modeling.md#brand-colours), including systems copied from reference DSL. Do the same for any newly added named product. Follow a supplied palette or apply an established colour at the owning boundary. Use the renderer’s role colours for generic systems and actors unless the reference assigns them a colour.
 
 ## Small, unambiguous edits
 
