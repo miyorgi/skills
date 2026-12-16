@@ -5,11 +5,18 @@ description: Create, update, check and preview C4 architecture models using Stru
 
 # Miyorgi C4
 
-Keep architecture in one DSL workspace, normally `workspace.dsl`. Miyorgi handles layout. For hosted use, follow the host's response format and let it apply, check, and preview the edits. For direct edits, use the short path below when the target and intended change are clear. Use the [shared modelling workflow](references/authoring.md#modelling-workflow) for design questions, new models, and edits that require architectural judgment.
+Keep one editable DSL workspace, normally `workspace.dsl`. Miyorgi handles layout. In hosted sessions follow the host's response format and let it apply, check and preview edits.
+
+## Conversation
+
+- Answer questions from the current model and agreed decisions. If evidence is missing or stale, read just the relevant DSL or code. For discussion alone, leave the model and preview alone and skip setup and checks.
+- When asked to show an existing diagram, switch the live preview to its declared key. Reuse it for follow-ups.
+- For a clear edit, apply it directly. If the evidence leaves a choice that changes the architecture, ask one short question and wait on that part. For example, “Does Core Banking check the name, or does Internet Banking call a separate service?” Treat the reply as the decision and carry on without reconfirming.
+- Lead with the answer or the effect of the change. One sentence usually suffices. Keep routine checks quiet. Surface problems that affect the result and give the next step. Include a link when needed to open the preview.
+
+Use the [shared modelling workflow](references/authoring.md#modelling-workflow) for new models and design work. For small edits use the steps below.
 
 Before the first preview of a new model, scan the visible company and product names for missing [brand colours](references/modeling.md#brand-colours), including systems copied from reference DSL. Do the same for any newly added named product. Follow a supplied palette or apply an established colour at the owning boundary. Use the renderer’s role colours for generic systems and actors unless the reference assigns them a colour.
-
-Talk through design decisions like a fellow architect. When an unresolved choice would materially change the model, ask one short question grounded in what is already known. Put the options in the question when helpful. Wait before editing the part that depends on the answer. Apply clear changes directly.
 
 ## Small, unambiguous edits
 
@@ -43,8 +50,6 @@ When asked to show a specific diagram in an existing live preview, run `miyorgi 
 Reuse an existing preview for the same file when available. Use the full URL printed by `serve`, including its access token. In a desktop coding agent with a preview pane, open the URL in that pane. If you cannot control the pane, give the user a clickable link to open there. Launch a separate browser only if the user requests it or you are in a terminal-only host.
 
 For broader modelling changes, verify the requested view against the [outcome checks](references/authoring.md#outcome-checks), then inspect shapes and legibility. For renderer issues, retain the DSL, view key, screenshot and expected reading.
-
-Lead with the architecture answer or what changed. A routine edit usually needs one sentence. Run the required checks quietly. Mention a warning, failure, or preview problem only if it affects what the user can use, or when asked. Link the preview if the user needs it to open the diagram.
 
 If the executable is unavailable, continue drafting and disclose any requested work that could not be checked or previewed. The supported DSL is a deliberate subset: unsupported syntax is an explicit capability gap, not permission to fabricate an alternative. Viewer architecture editing and saved Structurizr JSON layout import are unsupported.
 
