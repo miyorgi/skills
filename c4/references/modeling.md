@@ -25,6 +25,12 @@ A container belongs inside its owning software system. An external software syst
 
 ### Groups
 
+On a busy view, check the existing model, agreed scope and relevant project docs for boundaries first. Many boxes are a cue to investigate, never evidence of ownership. If the distinction matters and remains unresolved, ask one concrete question using names from the model. For example, “Are the Claims Portal, Register and Triage Service separate systems or parts of one Claims system?”
+
+- For separate systems in a confirmed domain, keep them as peers and show the domain as a named group.
+- For applications or stores inside one system, show that system once on the landscape and its internals in a container view. Confirm the scope before restructuring an existing model.
+- If the peers really are independent, keep the landscape flat. Offer a focused view when it would help. Skip the question for known boundaries, incidental edits or requests to preserve the existing structure.
+
 Use a named `group` when the view benefits from knowing which peers belong together: for example, two products operated by one company in a system landscape, or containers in a known subsystem. Use the real company, domain or subsystem name. Keep unrelated systems, third-party providers and people outside unless the evidence puts them inside. Preserve authored groups and use kinds and ownership to place their members at the right C4 level. Avoid introducing groups just for layout or a shared technology. Verify the group boundary is visible and meaningful at the selected level.
 
 The [Structurizr cookbook](https://docs.structurizr.com/dsl/cookbook/groups/) demonstrates organisational boundaries on a landscape. The [notation guide](https://docs.structurizr.com/ui/diagrams/notation#boundaries-and-groups) distinguishes peer groups from the software system and container boundaries that indicate C4 scope. Use one grouping level for Miyorgi compatibility.
