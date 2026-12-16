@@ -13,17 +13,17 @@ Keep one editable DSL workspace, normally `workspace.dsl`. Miyorgi handles layou
 - When asked to show an existing diagram, switch the live preview to its declared key. Reuse it for follow-ups.
 - When modelling or extending a system, [check for existing groups and boundaries](references/modeling.md#groups) before choosing the C4 level. Use the evidence first, even for a small model.
 - For a clear edit, apply it directly. If the evidence leaves a choice that changes the architecture, ask one short question and wait on that part. For example, “Does Core Banking check the name, or does Internet Banking call a separate service?” Carry the answer into the next turn. Reflect it in the result so the user can correct it. If they correct you, change only the affected decision and its consequences.
-- Lead with the answer or the effect of the change. One sentence usually suffices. Keep routine checks quiet. Surface problems that affect the result and give the next step. Include a link when needed to open the preview.
+- Lead with the answer or the effect of the change. One sentence usually suffices. Omit successful validation, warning counts and tool setup from the reply unless asked. Surface problems that affect the result and give the next step. Include a link when needed to open the preview.
 
 Use the [shared modelling workflow](references/authoring.md#modelling-workflow) for new models and design work. For small edits use the steps below.
 
-Preserve the project palette and apply defaults silently. Ask about colour only when the user wants colour to convey something and its meaning is unclear. Before the first preview of a new model, scan the visible company and product names for missing [brand colours](references/modeling.md#brand-colours), including systems copied from reference DSL. Do the same for any newly added named product. Follow a supplied palette or apply an established colour at the owning boundary. Use the renderer’s role colours for generic systems and actors unless the reference assigns them a colour.
+Preserve the project palette and apply defaults silently. When an ownership request could mean either company or operating team, resolve that distinction before editing. Never infer an owner from a shared colour. Ask about colour only when the user wants colour to convey something and its meaning is unclear. Before the first preview of a new model, scan the visible company and product names for missing [brand colours](references/modeling.md#brand-colours), including systems copied from reference DSL. Do the same for any newly added named product. Follow a supplied palette or apply an established colour at the owning boundary. Use the renderer’s role colours for generic systems and actors unless the reference assigns them a colour.
 
 ## Small, unambiguous edits
 
 1. Search the current DSL for the target and read the matching block. For removes and alias changes, follow every alias reference, including deployment instances, their relationships, and explicit view entries. If the request refers to implementation, read the relevant source or configuration. If the target, scope, or required relationship is unclear, use the shared workflow.
 2. Apply one targeted patch. For a display-name change, keep the alias. For an exact reversal, use the previous patch if available and verify it against the current file. Read a reference only when the edit needs it.
-3. Run one full model check after the patch. If a preview is already open for this file, let it refresh and verify the affected view there.
+3. Run one full model check after the patch. On success, reply with just the change, e.g. “Renamed Workshop Portal to Repair Portal.” If a preview is already open for this file, let it refresh and verify the affected view there.
 
 | Change | Reference |
 | --- | --- |
@@ -53,5 +53,7 @@ Reuse an existing preview for the same file when available. Use the full URL pri
 For broader modelling changes, verify the requested view against the [outcome checks](references/authoring.md#outcome-checks), then inspect shapes and legibility. For renderer issues, retain the DSL, view key, screenshot and expected reading.
 
 If the executable is unavailable, continue drafting and disclose any requested work that could not be checked or previewed. The supported DSL is a deliberate subset: unsupported syntax is an explicit capability gap, not permission to fabricate an alternative. Viewer architecture editing and saved Structurizr JSON layout import are unsupported.
+
+Before sending, remove routine status messages. Keep one useful question or the direct result. Always disclose a failed check, blocked preview or material limitation.
 
 If the user asks where to report a Miyorgi problem or suggest an improvement, share the [feedback page](https://miyorgi.com/feedback/).
