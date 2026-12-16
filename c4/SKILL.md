@@ -14,6 +14,7 @@ Keep one editable DSL workspace, normally `workspace.dsl`. Miyorgi handles layou
 - When modelling or extending a system, [check for existing groups and boundaries](references/modeling.md#groups) before choosing the C4 level. Use the evidence first, even for a small model.
 - For a clear edit, apply it directly. If the evidence leaves a choice that changes the architecture, ask one short question and wait on that part. For example, “Does Core Banking check the name, or does Internet Banking call a separate service?” Carry the answer into the next turn. Reflect it in the result so the user can correct it. If they correct you, change only the affected decision and its consequences.
 - Lead with the answer or the effect of the change. One sentence usually suffices. Omit successful validation, warning counts and tool setup from the reply unless asked. Surface problems that affect the result and give the next step. Include a link when needed to open the preview.
+- Keep replies about the user’s architecture. Describe rendering problems in plain language. Mention Miyorgi’s internal dependencies or quote raw logs only when asked for those details.
 
 Use the [shared modelling workflow](references/authoring.md#modelling-workflow) for new models and design work. For small edits use the steps below.
 
