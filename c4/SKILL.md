@@ -24,7 +24,7 @@ Preserve the project palette and apply defaults silently. When an ownership requ
 
 1. Search the current DSL for the target and read the matching block. For removes and alias changes, follow every alias reference, including deployment instances, their relationships, and explicit view entries. If the request refers to implementation, read the relevant source or configuration. If the target, scope, or required relationship is unclear, use the shared workflow.
 2. Apply one targeted patch. For a display-name change, keep the alias. For an exact reversal, use the previous patch if available and verify it against the current file. Read a reference only when the edit needs it.
-3. Run one full model check after the patch. On success, reply with just the change, e.g. “Renamed Workshop Portal to Repair Portal.” If a preview is already open for this file, let it refresh and verify the affected view there.
+3. Run one full model check after the patch. On success, reply with just the change, e.g. “Renamed Workshop Portal to Repair Portal.” Let an open preview refresh automatically.
 
 | Change | Reference |
 | --- | --- |
@@ -51,7 +51,7 @@ When asked to show a specific diagram in an existing live preview, run `miyorgi 
 
 Reuse an existing preview for the same file when available. Use the full URL printed by `serve`, including its access token. In a desktop coding agent with a preview pane, open the URL in that pane. If you cannot control the pane, give the user a clickable link to open there. Launch a separate browser only if the user requests it or you are in a terminal-only host.
 
-For broader modelling changes, verify the requested view against the [outcome checks](references/authoring.md#outcome-checks), then inspect shapes and legibility. For renderer issues, retain the DSL, view key, screenshot and expected reading.
+Verify the [modelling outcome](references/authoring.md#outcome-checks) from the DSL and check results. Miyorgi handles layout locally. For routine edits and previews, skip screenshots, exports and reading rendered SVG or scene data. Export only when requested or needed for a deliverable. Inspect a rendered view only for a requested visual review or a specific display problem.
 
 If the executable is unavailable, continue drafting and disclose any requested work that could not be checked or previewed. The supported DSL is a deliberate subset: unsupported syntax is an explicit capability gap, not permission to fabricate an alternative. Viewer architecture editing and saved Structurizr JSON layout import are unsupported.
 

@@ -13,9 +13,8 @@ the picture. The standard scope of a C4 level goes without a list of everything
 outside it.
 
 If the diagram distinguishes elements or relationships by colour, its key should
-explain the coloured groups and how relationship colours work. Verify the key in
-the intended preview or export. If the renderer omits it, flag that limitation
-and include a key alongside the diagram when sharing it.
+explain the coloured groups and how relationship colours work. For a visual review, check the key in the requested view. If it is missing,
+flag that limitation and include a key alongside the diagram when sharing it.
 
 ## Focused views
 
@@ -198,7 +197,7 @@ The payload must be real base64; the ellipsis illustrates syntax only. The binar
 does not execute inline PlantUML or fetch remote images. Image text uses intrinsic
 image size rather than native C4 text measurement.
 
-Run `check` for all declared views, then preview the requested views. For sequence,
+Run `check` once for the workspace and show any requested views. In the DSL, for sequence,
 verify chronology and responses; for deployment, verify environment, nesting,
 replicas and instance identity; for code, verify member signatures, ownership and
 relationship direction against the implementation evidence.

@@ -1,6 +1,6 @@
 # Preview and presentation
 
-Use the actual URL printed by `miyorgi c4 serve`; its fragment contains the access token. Inspect the requested declared view rather than assuming the first view is the right one. The viewer reads the DSL; architecture editing happens in that file.
+Use the actual URL printed by `miyorgi c4 serve`; its fragment contains the access token. Select the requested view by its declared key. Showing it requires no screenshot or export. The viewer reads the DSL; architecture editing happens in that file.
 
 Normal reading size preserves legibility, shrinking only as far as 90% when the whole diagram fits. Larger diagrams may need scrolling or explicit zooming. Fit intentionally displays the whole diagram at a smaller scale. These controls require a viewer version that supports them.
 
