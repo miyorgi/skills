@@ -18,6 +18,12 @@ Use this workflow with the current DSL. In a hosted conversation, return the hos
 5. **Preserve references.** Keep unaffected aliases, view keys, relationship order, properties, and model facts. Rename a declaration in place when its identity is the same. For removal, trace its alias through relationships, deployments, and explicit view entries. Remove dangling references and empty groups or deployment nodes dedicated to that element.
 6. **Check and report.** Check the proposed result against the criteria below. Lead with what changed or what you recommend. For a general explanation, say what the system does and trace one main interaction. Give more detail when requested. Keep ordinary replies to a few short sentences. If a check failed, try to repair it before replying. If it still fails, explain the modelling issue in plain language and give a concrete next step.
 
+## Conversational review
+
+Use the names the user sees. For “what if”, explain the trade-off before changing anything. For “show me”, open the relevant existing view. If the user points out clutter, identify the hardest path to follow. Use an existing focused view or propose one with a specific purpose, retaining the complete landscape. Avoid a questionnaire about layout or colours.
+
+For example, in a claims discussion where the service boundary is unknown, ask “Are the portal and register separate systems, or part of one Claims system?” If the user says “Separate, both in Claims”, preserve both systems and group them under Claims. A useful reply is “The portal and register now sit together under Claims. Both are still separate systems.”
+
 ## Outcome checks
 
 - The edit follows the user's confirmed intent. Describe proposals as proposals. A request to explore an option leaves the current model intact.
