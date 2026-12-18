@@ -25,13 +25,12 @@ A container belongs inside its owning software system. An external software syst
 
 ### Groups
 
-Look for established groups whenever you model new structure. Check the DSL, agreed scope and relevant project docs. A shared team, similar names or a crowded view alone cannot establish a system boundary. If the distinction matters and remains unresolved, ask one concrete question using names from the model. For example, “Are the Claims Portal, Register and Triage Service separate systems or parts of one Claims system?”
+At any size, check which elements belong together and why. Read the relevant DSL, user statements and nearby domain or ownership docs. Look for established boundaries even if the model has no groups yet. On later edits, check the affected peers for a missing group, an outdated membership or a separate owner. Reuse confirmed names. Preserve unrelated groups.
 
-- For separate systems in a confirmed domain, keep them as peers and show the domain as a named group.
-- For applications or stores inside one system, show that system once on the landscape and its internals in a container view. Confirm the scope before restructuring an existing model.
-- If the peers really are independent, keep the landscape flat. Offer a focused view when it would help. Skip the question for known boundaries, incidental edits or requests to preserve the existing structure.
-
-Use a named `group` when the view benefits from knowing which peers belong together: for example, two products operated by one company in a system landscape, or containers in a known subsystem. Use the real company, domain or subsystem name. Keep unrelated systems, third-party providers and people outside unless the evidence puts them inside. Preserve authored groups and use kinds and ownership to place their members at the right C4 level. Avoid introducing groups just for layout or a shared technology. Verify the group boundary is visible and meaningful at the selected level.
+- Group peer systems by a documented business domain or organisation when it helps the reader. Group containers by a real subsystem. Use one consistent basis at a given level. Evidence can justify leaving some peers ungrouped.
+- If the applications and stores form one software system, show that system once on the landscape and its internals in a container view. Confirm before restructuring an existing model.
+- With a plausible but uncertain split, ask one question whose answer changes the diagram. “Do we run the repair network, or does a partner?” Or “Are Claims Portal and Triage separate systems or parts of one Claims system?” Reuse the answer. Skip questions for known boundaries, incidental edits or requests to keep the structure.
+- A team name, shared technology, similar spelling, layout pressure or colour alone cannot establish a system boundary. Keep independent peers flat. If a view gets crowded, preserve the overview and offer a focused view of the relevant flow. Check that each group helps explain the selected view.
 
 The [Structurizr cookbook](https://docs.structurizr.com/dsl/cookbook/groups/) demonstrates organisational boundaries on a landscape. The [notation guide](https://docs.structurizr.com/ui/diagrams/notation#boundaries-and-groups) distinguishes peer groups from the software system and container boundaries that indicate C4 scope. Use one grouping level for Miyorgi compatibility.
 
@@ -108,8 +107,7 @@ Use a six-digit hex value. An explicit user preference, including a supplied
 palette or neutral styling, takes priority. Use the palette's designated primary
 colour when one is given. Preserve colours already set in the DSL unless the
 user asks to update them. When adapting a reference diagram, carry over its evidenced
-colour groupings even for fictional systems. Apply an actor colour only if the
-reference assigns one to that role.
+colour groupings even for fictional systems. Preserve any explicit actor colours.
 
 When creating or updating a view, check the brand of any visible named company
 or product with no colour set, including existing third-party systems. Confirm
@@ -144,7 +142,29 @@ another system's diagram boundary.
 External systems without their own brand use a neutral tint. Keep the
 `External` tag when adding a provider colour. Instances retain the logical
 element’s colour. People and systems marked as actors do not inherit the
-workspace brand. Leave actor colours unset unless requested.
+workspace brand automatically.
+
+For a short key, pair `"miyorgi.brandName" "Big Bank"` with the existing
+`miyorgi.brandColor` in the workspace or owning system's properties. Use the
+organisation's short name consistently. Give a separate partner its own name
+and colour on its system. Avoid repeating the brand on each child.
+
+On a person who represents that organisation, set
+`"miyorgi.affiliation" "Big Bank"` in the person's properties. Use the
+partner's name for partner staff. Derive this from confirmed responsibilities.
+Group membership, interaction, or exclusive use of one product alone does
+not establish affiliation. For example, an employee using personal banking
+acts as a customer. Leave that role neutral. Use `tags "Customer"` when
+the model identifies a customer. The key uses Customers for that role and
+People for a mixed neutral set. Check that each key label is true for
+every item it covers. A neighbouring system can have the same owner.
+Use `External` only for confirmed third parties. Only name a colour after
+a group when the group actually represents the named owner.
+
+An unknown or conflicting affiliation colour leaves a person grey. An
+explicit personal colour wins. Do not guess, add a colour prompt, or use
+an affiliation to move a person into a group. Keep generic software actors
+separate from people.
 
 The renderer maps brand colours to a bright palette for display. Keep
 the original hex values in the model. Similar hues can share a swatch.
