@@ -2,7 +2,9 @@
 
 Use the actual URL printed by `miyorgi c4 serve`; its fragment contains the access token. Select the requested view by its declared key. Showing it requires no screenshot or export. The viewer reads the DSL; architecture editing happens in that file.
 
-Normal reading size preserves legibility, shrinking only as far as 90% when the whole diagram fits. Larger diagrams may need scrolling or explicit zooming. Fit intentionally displays the whole diagram at a smaller scale. These controls require a viewer version that supports them.
+Use normal zoom to read labels and Fit for an overview. Large diagrams can scroll. The renderer reserves space for relationship labels and arrowheads at a consistent text size within each view. Zoom scales the entire view.
+
+If the user reports crowding, check which labels, shapes or arrows are affected. Preserve meaningful connections. If the view mixes unrelated questions, offer a focused view alongside the original.
 
 Select an element to inspect its full description. Static rendering shows display descriptions. Interactive rendering retains the same geometry but hides those descriptions until hover or keyboard focus; names and metadata remain centered. Drill-down follows declared model views, never inferred element names or fabricated C4 levels. Sequence participants retain their full shapes.
 

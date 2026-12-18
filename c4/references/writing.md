@@ -47,6 +47,8 @@ Use the actual evidence, not this table, to choose verbs and objects. Keep trans
 
 Prefer specific labels over `Uses`, `Calls` or `Connects to` when the interaction is known. If only a dependency is evidenced, a generic label is honest: retain it and flag missing detail rather than guessing. Usually a label is shorter than an element caption; the 5–14-word caption guideline is not a minimum for labels. Preserve essential facts and protocol details rather than enforcing a word count. Relationship labels currently have no separate display-description property, so do not shorten away facts expecting a hidden full version to survive.
 
+Keep relationship labels as plain text. Let the renderer wrap them and reserve space around arrows. Avoid manual line breaks, padding or shortening a label just to squeeze it into a gap. Put a known protocol in the technology field when supported.
+
 Do not infer protocol or reverse an arrow to improve grammar or layout. A request from an application to a database can read `Reads orders from`; its direction still expresses the application's dependency on the database, not the returned data flow. Add a separate reverse relationship only when it represents an evidenced interaction.
 
 ## Review writing diagnostics
