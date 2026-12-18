@@ -28,6 +28,7 @@ A container belongs inside its owning software system. An external software syst
 At any size, check which elements belong together and why. Read the relevant DSL, user statements and nearby domain or ownership docs. Look for established boundaries even if the model has no groups yet. On later edits, check the affected peers for a missing group, an outdated membership or a separate owner. Reuse confirmed names. Preserve unrelated groups.
 
 - Group peer systems by a documented business domain or organisation when it helps the reader. Group containers by a real subsystem. Use one consistent basis at a given level. Evidence can justify leaving some peers ungrouped.
+- Group related services under a known provider when it clarifies ownership. Leave unrelated providers separate unless the user asks for an external grouping. Preserve existing groups. Let the renderer align nearby edges without adding filler elements or changing memberships.
 - If the applications and stores form one software system, show that system once on the landscape and its internals in a container view. Confirm before restructuring an existing model.
 - With a plausible but uncertain split, ask one question whose answer changes the diagram. “Do we run the repair network, or does a partner?” Or “Are Claims Portal and Triage separate systems or parts of one Claims system?” Reuse the answer. Skip questions for known boundaries, incidental edits or requests to keep the structure.
 - A team name, shared technology, similar spelling, layout pressure or colour alone cannot establish a system boundary. Keep independent peers flat. If a view gets crowded, preserve the overview and offer a focused view of the relevant flow. Check that each group helps explain the selected view.
@@ -139,8 +140,16 @@ separately owned third-party software system with `tags "External"`. Use this ta
 for ownership. A bank-owned system still belongs to the bank when shown outside
 another system's diagram boundary.
 
-External systems without their own brand use a neutral tint. Keep the
-`External` tag when adding a provider colour. Instances retain the logical
+For example, Core Banking is outside Internet Banking but still belongs to the
+bank. Only the third-party email service gets `External`. When ownership matters
+and is unclear, ask once, “Does the bank run this service or buy it from a provider?”
+
+Unbranded external systems use neutral slate grey. Keep the `External` tag
+when adding a provider colour. The type remains `softwareSystem`. Miyorgi shows
+`[External software system]` automatically, including in a mixed group. A
+visible group containing only external systems already supplies context, so
+its members keep `[Software system]`. Keep these labels out of element names
+and descriptions. Instances retain the logical
 element’s colour. People and systems marked as actors do not inherit the
 workspace brand automatically.
 
