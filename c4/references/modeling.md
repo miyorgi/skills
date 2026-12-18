@@ -155,8 +155,16 @@ partner's name for partner staff. Derive this from confirmed responsibilities.
 Group membership, interaction, or exclusive use of one product alone does
 not establish affiliation. For example, an employee using personal banking
 acts as a customer. Leave that role neutral. Use `tags "Customer"` when
-the model identifies a customer. The key uses Customers for that role and
-People for a mixed neutral set. For confirmed staff add `Staff` to the
+the model identifies a customer.
+
+Name people by their role in the system. The key uses that name when a
+neutral colour represents one visible role, even if it appears more than once.
+For example, use `Patient` or `Personal Banking Customer` directly in the model.
+When several roles share that colour, the key says `Customers` if all are
+tagged as customers and `People` otherwise. Roles outside the view do not
+affect its key. There is no need to add tags just to change the wording.
+
+For confirmed staff add `Staff` to the
 person’s tags, keeping existing tags. A role tag such as `Bank Staff`
 already qualifies. With a matching affiliation the key reads
 `Staff, Big Bank`. Affiliation alone gives `People, Big Bank` because
