@@ -157,21 +157,21 @@ not establish affiliation. For example, an employee using personal banking
 acts as a customer. Leave that role neutral. Use `tags "Customer"` when
 the model identifies a customer.
 
-Name people by their role in the system. The key uses that name when a
-neutral colour represents one visible role, even if it appears more than once.
-For example, use `Patient` or `Personal Banking Customer` directly in the model.
-When several roles share that colour, the key says `Customers` if all are
-tagged as customers and `People` otherwise. Roles outside the view do not
-affect its key. There is no need to add tags just to change the wording.
+Name people by their role in the system. Tag confirmed employees `Staff`,
+preserving existing tags. A role tag such as `Bank Staff` already qualifies.
+An affiliation alone does not establish employment.
 
-For confirmed staff add `Staff` to the
-person’s tags, keeping existing tags. A role tag such as `Bank Staff`
-already qualifies. With a matching affiliation the key reads
-`Staff, Big Bank`. Affiliation alone gives `People, Big Bank` because
-a representative may be a contractor. Check that each key label is true for
-every item it covers. A neighbouring system can have the same owner.
-Use `External` only for confirmed third parties. Only name a colour after
-a group when the group actually represents the named owner.
+Let the renderer build the key from the visible roles sharing each colour.
+
+- One distinct role, even if repeated, keeps its name. Examples include
+  `Patient`, `Personal Banking Customer` and `Pharmacist, Elm Pharmacy`.
+- Several staff roles at one organisation share `Staff, Big Bank`.
+- Several neutral roles share `Customers` if all are tagged as customers,
+  or `People` otherwise.
+
+Check that the label fits everyone it covers. Keep role names and affiliation
+separate in the model. Avoid adding colours, groups or tags for the sake of
+a key entry. A view change can change the label without changing the colour.
 
 An unknown or conflicting affiliation colour leaves a person grey. An
 explicit personal colour wins. Do not guess, add a colour prompt, or use
