@@ -116,7 +116,7 @@ or product with no colour set, including existing third-party systems. Confirm
 the product identity from the model and conversation. Use its official primary
 colour, or sample a representative hue from its official logo or product icon
 when the asset uses multiple colours. Use a confidently known colour if lookup
-is unavailable. Otherwise use neutral grey and continue. A generic provider,
+is unavailable. Otherwise leave the colour unset and continue. A generic provider,
 fictional name, ambiguous brand or technology choice alone does not establish
 a brand. For example, hosting a bank's API on AWS leaves the API in the bank's
 palette.
@@ -141,29 +141,20 @@ separately owned third-party software system with `tags "External"`. Use this ta
 for ownership. A bank-owned system still belongs to the bank when shown outside
 another system's diagram boundary.
 
-An `External` system and its descendants use neutral grey unless a brand colour
-is set on that system or a descendant. Set a provider's brand on its own
-software system once its brand colour is supplied or established. Preserve the
-`External` tag when updating the provider. Logical instances keep the colour of the system or
-container they instantiate in deployment views. Older binaries, including
-0.1.0-beta.2, may still inherit workspace colours for `External`; verify the
-actual preview before claiming this neutral treatment is available.
-People and software systems marked with `miyorgi.layoutRole` = `actor` stay
-neutral by default. Set `miyorgi.brandColor` on the actor only when the user
-explicitly wants that actor branded.
+External systems without their own brand use a neutral tint. Keep the
+`External` tag when adding a provider colour. Instances retain the logical
+element’s colour. People and systems marked as actors do not inherit the
+workspace brand. Leave actor colours unset unless requested.
 
-All C4 levels use one brand scheme, with white interiors and no depth shading.
-The supplied base colour is used for outlines and text when legible against
-white. The renderer darkens it only as needed: at least 3:1 for outlines and
-4.5:1 for text. Thus pale brands may need darker text than outlines. Expanded
-boundaries use the same white interior and brand outline/text. Shared-brand
-groups use that brand; mixed-brand groups remain neutral. People retain the
-multi-system neutral rule above. Without a brand, use neutral grey outlines
-and dark text. External image diagrams retain their original artwork.
+The renderer maps brand colours to a bright palette for display. Keep
+the original hex values in the model. Similar hues can share a swatch.
+Unbranded views can use colours by role, such as people and storage.
+Frames have lighter fills than their shapes. Groups with mixed ownership
+use a neutral frame. External images keep their original artwork.
 
-Relationships use their source element's outline colour for the line and
-arrowhead, and the source text colour for the action and technology labels.
-Return messages follow their actual source. Colour does not change routing.
+Names are bold. Supporting text and labels use medium weight. Each line,
+arrowhead and label uses the source’s colour family, including on return
+messages. For white interiors, set `"miyorgi.brandStyle" "outline"`.
 
 For an explicitly requested exact-brand comparison, set
 `"miyorgi.brandContrast" "none"` in workspace or element properties. Outlines
