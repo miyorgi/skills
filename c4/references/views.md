@@ -12,8 +12,11 @@ explains. Describe deliberate exclusions by name or category when they shape
 the picture. The standard scope of a C4 level goes without a list of everything
 outside it.
 
-If the diagram distinguishes elements or relationships by colour, its key should
-explain the coloured groups and how relationship colours work. For a visual review, check the key in the requested view. If it is missing,
+The key names visible frames by type and model name, such as
+`Group, Big Bank`, `System boundary, Internet Banking System` and
+`Container boundary, Backend`. Use plain model names without the key prefix.
+Dashed frames show groups. Solid frames show expanded systems and containers.
+Relationship colours follow the source. For a visual review, check the key in the requested view. If it is missing,
 flag that limitation and include a key alongside the diagram when sharing it.
 
 ## Focused views

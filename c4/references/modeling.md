@@ -156,7 +156,11 @@ Group membership, interaction, or exclusive use of one product alone does
 not establish affiliation. For example, an employee using personal banking
 acts as a customer. Leave that role neutral. Use `tags "Customer"` when
 the model identifies a customer. The key uses Customers for that role and
-People for a mixed neutral set. Check that each key label is true for
+People for a mixed neutral set. For confirmed staff add `Staff` to the
+person’s tags, keeping existing tags. A role tag such as `Bank Staff`
+already qualifies. With a matching affiliation the key reads
+`Staff, Big Bank`. Affiliation alone gives `People, Big Bank` because
+a representative may be a contractor. Check that each key label is true for
 every item it covers. A neighbouring system can have the same owner.
 Use `External` only for confirmed third parties. Only name a colour after
 a group when the group actually represents the named owner.
@@ -165,6 +169,13 @@ An unknown or conflicting affiliation colour leaves a person grey. An
 explicit personal colour wins. Do not guess, add a colour prompt, or use
 an affiliation to move a person into a group. Keep generic software actors
 separate from people.
+
+A small set of systems inheriting one named workspace colour can receive
+distinct tints. Each keeps its tint across views, including its containers,
+components and instances. When the palette runs out, the shared brand colour
+applies. Set an explicit system colour to preserve a specific shared palette.
+Keep the organisation colour on the organisation. Never split groups or
+invent owners for visual variety.
 
 The renderer maps brand colours to a bright palette for display. Keep
 the original hex values in the model. Similar hues can share a swatch.
