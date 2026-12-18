@@ -15,7 +15,8 @@ outside it.
 The key names visible frames by type and model name, such as
 `Group, Big Bank`, `System boundary, Internet Banking System` and
 `Container boundary, Backend`. Use plain model names without the key prefix.
-Dashed frames show groups. Solid frames show expanded systems and containers.
+Dashed frames show groups. Groups with identical styling share one key entry.
+Solid frames show expanded systems and containers.
 Relationship colours follow the source. For a visual review, check the key in the requested view. If it is missing,
 flag that limitation and include a key alongside the diagram when sharing it.
 
