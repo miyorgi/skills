@@ -5,7 +5,7 @@ description: Create, update, check and preview C4 architecture models using Stru
 
 # Miyorgi C4
 
-Keep one editable DSL workspace, normally `workspace.dsl`. Model the actual responsibilities and interactions. Miyorgi handles layout. Keep the primary customer above the systems. Let Miyorgi choose where people sit within their groups. Preserve ownership, boundaries and arrow direction. In hosted sessions follow the host's response format and let it apply, check and preview edits.
+Keep one editable DSL workspace, normally `workspace.dsl`. Model the actual responsibilities and interactions. Miyorgi handles layout. Prefer the primary customer above the groups and comparable roles aligned with the systems they use. Let readability guide exceptions. Preserve ownership, boundaries and arrow direction. In hosted sessions follow the host's response format and let it apply, check and preview edits.
 
 ## Conversation
 

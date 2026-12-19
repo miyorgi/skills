@@ -4,7 +4,11 @@ Use the actual URL printed by `miyorgi c4 serve`; its fragment contains the acce
 
 Use normal zoom to read labels and Fit for an overview. Large diagrams can scroll. The renderer reserves space for relationship labels and arrowheads at a consistent text size within each view. Zoom scales the entire view.
 
-When reviewing a layout, check ownership and arrow direction first. Look for obscured labels, unnecessary bends, crossings and long connections. In automatic layouts, keep the primary customer and other people outside boundaries at the top, clear of overhead lines and labels. For people inside a group or boundary, prefer left, right, below, then above their system when the choices read equally well. Let shorter, clearer connections and legible text take priority over that order. Respect explicit layout choices. No extra screenshot or review pass is needed for routine edits.
+When reviewing an automatic landscape, preserve ownership, arrow direction and explicit layout choices. Check for obscured labels, missing arrowheads and crossings first. Keep people outside the groups at the top, clear of unrelated lines.
+
+Prefer matching rows for comparable roles in peer groups. For example, a doctor and a pharmacist can each sit above their own system, with the patient above both groups. Let Miyorgi choose where lines meet shapes. Allow different positions if alignment crowds a label, adds crossings or makes text harder to read. When several placements work, favour straight links, clear gaps and a compact view.
+
+No extra screenshot or review pass is needed for routine edits.
 
 If the user reports crowding, check which labels, shapes or arrows are affected. Preserve meaningful connections. If the view mixes unrelated questions, offer a focused view alongside the original.
 

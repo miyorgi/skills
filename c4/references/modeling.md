@@ -35,7 +35,7 @@ At any size, check which elements belong together and why. Read the relevant DSL
 
 Let the question guide the reading order. For a clear hand-off, name what passes between the parties. A prescribing system sends a token to a patient, who presents it to a pharmacist. The dispensing system retrieves the prescription from the prescribing system. Keep that last arrow pointing back to its provider.
 
-Place people inside a group or boundary only when membership is known. A patient dealing with a clinic and a pharmacy stays outside both. Membership guides layout. It does not establish employment or brand affiliation. Avoid inventing a sequence from dependencies or asking the user where to put a shape. When order matters and is unclear, use the evidence or ask one question about the interaction.
+Place people inside a group or boundary only when membership is known. A patient dealing with a clinic and a pharmacy stays outside both. People with similar interactions in different groups can share a visual row. Keep their distinct roles. Group membership alone does not establish employment or brand affiliation. Never add groups, tags or relationships just to align shapes. Avoid inventing a sequence from dependencies or asking the user where to put a shape. When order matters and is unclear, use the evidence or ask one question about the interaction.
 
 The [Structurizr cookbook](https://docs.structurizr.com/dsl/cookbook/groups/) demonstrates organisational boundaries on a landscape. The [notation guide](https://docs.structurizr.com/ui/diagrams/notation#boundaries-and-groups) distinguishes peer groups from the software system and container boundaries that indicate C4 scope. Use one grouping level for Miyorgi compatibility.
 
