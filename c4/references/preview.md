@@ -4,7 +4,7 @@ Use the actual URL printed by `miyorgi c4 serve`; its fragment contains the acce
 
 Use normal zoom to read labels and Fit for an overview. Large diagrams can scroll. The renderer reserves space for relationship labels and arrowheads at a consistent text size within each view. Zoom scales the entire view.
 
-When reviewing a layout, check ownership and arrow direction first. Look for obscured labels, unnecessary bends, crossings and long connections. Prefer a clear reading order, aligned groups and people above the systems they use when space permits. A person beside a system is fine if the relationships are easier to read. Respect explicit layout choices. No extra screenshot or review pass is needed for routine edits.
+When reviewing a layout, check ownership and arrow direction first. Look for obscured labels, unnecessary bends, crossings and long connections. In automatic layouts, keep the primary customer and other people outside boundaries at the top, clear of overhead lines and labels. For people inside a group or boundary, prefer left, right, below, then above their system when the choices read equally well. Let shorter, clearer connections and legible text take priority over that order. Respect explicit layout choices. No extra screenshot or review pass is needed for routine edits.
 
 If the user reports crowding, check which labels, shapes or arrows are affected. Preserve meaningful connections. If the view mixes unrelated questions, offer a focused view alongside the original.
 
