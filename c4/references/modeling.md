@@ -148,7 +148,8 @@ For example, Core Banking is outside Internet Banking but still belongs to the
 bank. Only the third-party email service gets `External`. When ownership matters
 and is unclear, ask once, “Does the bank run this service or buy it from a provider?”
 
-Unbranded external systems use neutral slate grey. Keep the `External` tag
+Unbranded external systems use medium neutral grey. A system outside the
+current scope can still be internal. Keep the `External` tag
 when adding a provider colour. The type remains `softwareSystem`. Miyorgi shows
 `[External software system]` automatically, including in a mixed group. A
 visible group containing only external systems already supplies context, so
