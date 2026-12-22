@@ -114,6 +114,10 @@ colour when one is given. Preserve colours already set in the DSL unless the
 user asks to update them. When adapting a reference diagram, carry over its evidenced
 colour groupings even for fictional systems. Preserve any explicit actor colours.
 
+In [AWS deployments](views.md#deployment), let the renderer identify the
+hosting service from deployment metadata. Leave service icons and tints out
+of logical container styles.
+
 When creating or updating a view, check the brand of any visible named company
 or product with no colour set, including existing third-party systems. Confirm
 the product identity from the model and conversation. Use its official primary

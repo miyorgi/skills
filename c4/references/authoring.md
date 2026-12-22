@@ -67,7 +67,33 @@ Preserve full descriptions. Use a concise source-grounded responsibility sentenc
 
 Apply role-specific shapes by default via tags and `views { styles { element "Tag" { shape ShapeName } } }`. Use `WebBrowser` for a browser UI, `Cylinder` for a database, `Bucket` for object storage, `Folder` for a filesystem directory, and `Person` for a human. For a known message queue use `Pipe`. An identity directory is a software system, not a filesystem folder. Keep explicit shapes; when the role is unclear or has no fitting notation, use the default shape. Shape never changes C4 kind. `"miyorgi.layoutRole" "actor"` is for an external software system genuinely acting as an entry-point actor, not every AI dependency.
 
-Set `"miyorgi.brandColor" "#2463EB"` at the owning element or at workspace level when one brand owns the workspace. Preserve authored colours and follow explicit user choices, including neutral styling. When a view you create or update shows a named product with no colour set, check its official brand guidelines or product assets. Use the primary colour, or a representative hue from the product icon if it uses several colours. Write the six-digit hex value to the owning element. Without lookup, use a confidently known colour. Generic, fictional or ambiguous providers stay neutral. A technology or hosting vendor does not brand the system using it. Mark separately owned third-party systems `External` and set their own colours without inheriting the workspace brand. Older binaries, including 0.1.0-beta.2, may still inherit workspace colours for `External`; verify the actual preview before claiming neutral rendering. Outside a diagram boundary does not mean third-party ownership. Instances retain logical colours. For [people and the key](modeling.md#brand-colours), record confirmed affiliations by name and use the `Staff` tag for employees. Preserve existing role tags. Keep customer roles neutral by default. The renderer maps colours to tints and uses lighter frames. Keep the original colour values in the DSL. Default contrast adjustment is `"miyorgi.brandContrast" "auto"`; `"readable"` keeps outlines exact with size-aware text adjustment; `"none"` is only for requested exact-colour comparisons.
+Set `"miyorgi.brandColor" "#2463EB"` at the owning element or at workspace level when one brand owns the workspace. Preserve authored colours and follow explicit user choices, including neutral styling. When a view you create or update shows a named product with no colour set, check its official brand guidelines or product assets. Use the primary colour, or a representative hue from the product icon if it uses several colours. Write the six-digit hex value to the owning element. Without lookup, use a confidently known colour. Generic, fictional or ambiguous providers stay neutral. A technology or hosting vendor does not brand the system using it. Mark separately owned third-party systems `External` and set their own colours without inheriting the workspace brand. Older binaries, including 0.1.0-beta.2, may still inherit workspace colours for `External`; verify the actual preview before claiming neutral rendering. Outside a diagram boundary does not mean third-party ownership. Application instances retain logical colours. See [managed resources in deployment views](views.md#deployment). For [people and the key](modeling.md#brand-colours), record confirmed affiliations by name and use the `Staff` tag for employees. Preserve existing role tags. Keep customer roles neutral by default. The renderer maps colours to tints and uses lighter frames. Keep the original colour values in the DSL. Default contrast adjustment is `"miyorgi.brandContrast" "auto"`; `"readable"` keeps outlines exact with size-aware text adjustment; `"none"` is only for requested exact-colour comparisons.
+
+### Icons
+
+Use confirmed technology names and let the renderer select available artwork locally.
+Keep names and metadata as readable text. Leave unfamiliar services unmarked.
+Avoid inventing symbols, searching for decorative icons or adding tags just to
+get a logo. Use custom artwork only when supplied or approved for reuse.
+
+The workspace or a single view can set `"miyorgi.icons" "off"` inside its
+`properties` block. Use `"custom"` for authored icons only or `"auto"` for
+recognised services and authored overrides (the default). A view wins over
+the workspace. Preserve the user's preference. No property is needed by default.
+
+For a requested override, tag the element and put a matching style in
+`views.styles`. Use a short, meaningful tag since it labels the key.
+
+```dsl
+element "Partner gateway" {
+    icon "icons/gateway.svg"
+}
+```
+
+Use a static SVG, PNG or JPEG within the workspace folder, relative to the
+DSL file (up to 512 KiB and 4096 pixels per side). An embedded base64 image
+URI also works. Keep local artwork with the DSL in Git. Remote links are
+unsupported. Keep a hosting icon on the deployment node, once per service.
 
 ## Other views
 

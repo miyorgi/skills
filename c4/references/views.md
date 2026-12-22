@@ -143,6 +143,22 @@ such as an evidenced load balancer. Deployment nodes can nest and carry `instanc
 "2"` to express a known replica count. Groups preserve organizational grouping.
 Do not infer replicas, failover, hosting vendors or networks from the logical view.
 
+For an AWS deployment, put the confirmed service in the host's name or
+technology, such as `AWS Lambda`, `Amazon S3` or `Amazon RDS`. Use a specific
+region only when known. Describe a standalone gateway or load balancer with
+its service technology on the infrastructure node. Reuse existing instances.
+Avoid adding a host or changing a shape just to get an icon. Follow the
+[icon preferences](authoring.md#icons) for automatic and custom artwork.
+
+Keep application colours on code, workers and directories. Model the actual
+bucket, queue, table or database with its corresponding shape and technology.
+The viewer marks recognised hosts and standalone services in the diagram and
+key. A matching S3 bucket, SQS queue, DynamoDB table or RDS database picks up
+the service tint, outline and text in that deployment. A directory in S3
+retains its own colour. Preserve explicit styling and logical ownership.
+If a distinction matters and the evidence is unclear, ask one question
+about the resource, such as “Is this the bucket itself or a folder in it?”
+
 Logical relationships are projected between their instances in the selected
 environment. Explicit instance or infrastructure relationships are also supported.
 If importing a source with a complete explicit physical topology, set
