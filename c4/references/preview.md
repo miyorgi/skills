@@ -2,7 +2,7 @@
 
 Use the actual URL printed by `miyorgi c4 serve`; its fragment contains the access token. Select the requested view by its declared key. Showing it requires no screenshot or export. The viewer reads the DSL; architecture editing happens in that file.
 
-Use normal zoom to read labels and Fit for an overview. Large diagrams can scroll. The renderer reserves space for relationship labels and arrowheads at a consistent text size within each view. Zoom scales the entire view.
+Use Fit for an overview and Readable to follow individual relationships on a dense diagram. In the live viewer or an interactive HTML export, choose Compact in the detail menu when screen space is limited. It preserves the relative positions of shapes and keeps technologies and relationship labels visible. Hover or focus to inspect a description and the full type. Standard keeps more space for reading inside shapes. Switch modes on the same view without editing the DSL, shortening names or dropping connections. Static exports use the standard layout.
 
 When reviewing an automatic landscape, preserve ownership, arrow direction and explicit layout choices. Check for obscured labels, missing arrowheads and crossings first. Keep people outside the groups at the top, clear of unrelated lines.
 
@@ -12,7 +12,7 @@ No extra screenshot or review pass is needed for routine edits.
 
 If the user reports crowding, check which labels, shapes or arrows are affected. Preserve meaningful connections. If the view mixes unrelated questions, offer a focused view alongside the original.
 
-Select an element to inspect its full description. Static rendering shows display descriptions. Interactive rendering retains the same geometry but hides those descriptions until hover or keyboard focus; names and metadata remain centered. Drill-down follows declared model views, never inferred element names or fabricated C4 levels. Sequence participants retain their full shapes.
+Select an element to inspect its full description. Static rendering shows display descriptions. In Standard, hover or focus a shape to read its description. Drill-down follows declared model views, never inferred element names or fabricated C4 levels. Sequence participants retain their full shapes.
 
 Customers stay grey by default. Confirmed staff use a lighter organisation tint. The key names visible groups and boundaries. Check that group edges clear labels and adjacent frames. Automatic landscape alignment may leave unequal group sizes to preserve readable connections. Confirm external metadata against the model’s ownership tags, even when a provider uses its own colour. Lines and arrows follow the source colour. See [modeling.md](modeling.md#brand-colours) for ownership and contrast settings.
 

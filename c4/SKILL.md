@@ -32,7 +32,7 @@ Preserve the project palette and apply defaults silently. When an ownership requ
 | Structure, ownership, supported DSL, shapes, brands | [modeling.md](references/modeling.md) |
 | Descriptions, captions, relationship labels, writing warnings | [writing.md](references/writing.md) |
 | Focused views, components, dynamic, sequence, deployment, native code or image views | [views.md](references/views.md) |
-| Viewer controls, presentation or layout diagnosis | [preview.md](references/preview.md) |
+| Viewer controls, Compact mode, presentation or layout diagnosis | [preview.md](references/preview.md) |
 | Missing executable or installation | [tool-setup.md](references/tool-setup.md) |
 
 ## Check and preview

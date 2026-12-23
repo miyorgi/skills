@@ -143,6 +143,15 @@ such as an evidenced load balancer. Deployment nodes can nest and carry `instanc
 "2"` to express a known replica count. Groups preserve organizational grouping.
 Do not infer replicas, failover, hosting vendors or networks from the logical view.
 
+Name the host so a reader can tell where the workload runs. Preserve existing
+resource names. For new nodes, use the role when it distinguishes the host
+(`Primary database` and `Read replica` with `Amazon RDS` as technology).
+When the child already explains the job, use the familiar service name
+(`Lambda` hosting `Label API`). Use short names like `S3` or `DynamoDB` inside
+a clearly labelled AWS boundary. Keep the provider when it removes ambiguity.
+Use metadata for a distinct runtime, engine or configuration when known.
+Keep the same names at every zoom level and in both display modes.
+
 For an AWS deployment, put the confirmed service in the host's name or
 technology, such as `AWS Lambda`, `Amazon S3` or `Amazon RDS`. Use a specific
 region only when known. Describe a standalone gateway or load balancer with
