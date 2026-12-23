@@ -2,7 +2,9 @@
 
 Use the actual URL printed by `miyorgi c4 serve`; its fragment contains the access token. Select the requested view by its declared key. Showing it requires no screenshot or export. The viewer reads the DSL; architecture editing happens in that file.
 
-Use Fit for an overview and Readable to follow individual relationships on a dense diagram. In the live viewer or an interactive HTML export, choose Compact in the detail menu when screen space is limited. It preserves the relative positions of shapes and keeps technologies and relationship labels visible. Hover or focus to inspect a description and the full type. Standard keeps more space for reading inside shapes. Switch modes on the same view without editing the DSL, shortening names or dropping connections. Static exports use the standard layout.
+New interactive diagrams open in Compact when available. The live viewer starts at Readable zoom. Interactive HTML starts at Fit. Keep the current detail choice when switching views. On older viewers, choose Compact in the detail menu if needed.
+
+Use Fit for the whole diagram. Readable keeps names, relationship labels and metadata legible, zooming out further in Compact when space allows. Dense views may still need scrolling. Hover or focus for descriptions and full types. Choose Standard for more room inside shapes. Keep the DSL unchanged for display changes. PNG and SVG exports use Standard.
 
 When reviewing an automatic landscape, preserve ownership, arrow direction and explicit layout choices. Check for obscured labels, missing arrowheads and crossings first. Keep people outside the groups at the top, clear of unrelated lines.
 
